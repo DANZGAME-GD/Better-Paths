@@ -1,18 +1,17 @@
 {
-	"geode": "5.10.1",
+	"geode": "6.0.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"id": "danzgame.better-paths",
 	"name": "Better Paths",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "DANZGAME",
 	"description": "Change How Paths Ui looks",
 	"dependencies": {
-		"ml5.improved-paths": ">=1.1.1-beta.1"
 	},
 	"links": {
 		"source": "https://github.com/DANZGAME-GD/Better-Paths",
